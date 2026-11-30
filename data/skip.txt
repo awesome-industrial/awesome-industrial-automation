@@ -49,3 +49,9 @@ Zhangweihui666/silver-tourism-digital-twin
 ioBroker/ioBroker.vis
 engyasin/awesome-mechatronics
 Fortiphyd/GRFICSv2
+brunnojob/ofs2x-offshore-operations
+fatasia/DeepMonkey-Studio
+MichielVanwelsenaere/HomeAutomation.CoDeSys3
+dengxiaoning/cesium_dev_kit
+nikonikoCW/Meteor3DEditor
+selmux/Alhasawi-ICS-OT-Security-projetcs

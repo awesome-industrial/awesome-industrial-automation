@@ -26,6 +26,9 @@ sections:
         url: https://www.codesys.com/
         description: Vendor-independent IEC 61131-3 development system and soft PLC runtime used by hundreds of controller manufacturers.
         commercial: true
+      - name: IronPLC
+        url: https://github.com/ironplc/ironplc
+        description: IEC 61131-3 compiler, runtime and VS Code extension written in Rust for off-the-shelf hardware.
   - title: IEC 61131-3 Tooling
     items:
       - name: MATIEC
@@ -105,3 +108,6 @@ sections:
       - name: OpenPnP
         url: https://github.com/openpnp/openpnp
         description: Machine control software and hardware designs for SMT pick and place machines, with vision-based part alignment.
+      - name: MTConnect C++ Agent
+        url: https://github.com/mtconnect/cppagent
+        description: Reference MTConnect agent that collects machine tool data over SHDR, JSON or MQTT and serves it as MTConnect XML or JSON.

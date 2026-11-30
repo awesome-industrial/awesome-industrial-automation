@@ -58,6 +58,9 @@ sections:
       - name: Modbus Register Maps
         url: https://github.com/proxus-io/modbus-register-maps
         description: Machine-readable YAML register maps for energy meters, inverters and drives, with address, data type, byte order, unit and scale.
+      - name: modpoll
+        url: https://github.com/top-maker/modpoll
+        description: Command-line Modbus poller that logs readings or forwards them to an MQTT broker, usable as a Modbus-to-MQTT gateway.
   - title: OPC UA
     items:
       - name: open62541
@@ -112,6 +115,9 @@ sections:
       - name: node-red-contrib-opcua
         url: https://github.com/mikakaraila/node-red-contrib-opcua
         description: Node-RED nodes for OPC UA clients and servers, based on node-opcua.
+      - name: opcilloscope
+        url: https://github.com/SquareWaveSystems/opcilloscope
+        description: Terminal OPC UA client for browsing, subscribing to and plotting server data on Windows, Linux and macOS.
   - title: MQTT and Sparkplug
     items:
       - name: Eclipse Paho Python
@@ -260,6 +266,9 @@ sections:
       - name: p-net
         url: https://github.com/rtlabs-com/p-net
         description: PROFINET device stack in C for embedded devices.
+      - name: CherryECAT
+        url: https://github.com/cherry-embedded/CherryECAT
+        description: Small, low-jitter EtherCAT master stack for microcontrollers running an RTOS.
   - title: Power Grid Protocols
     items:
       - name: stepfunc dnp3

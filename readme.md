@@ -72,6 +72,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [modbus-serial](https://github.com/yaacov/node-modbus-serial) - Pure JavaScript Modbus RTU and TCP client and server for Node.js.
 - [Modbus-STM32-HAL-FreeRTOS](https://github.com/alejoseb/Modbus-STM32-HAL-FreeRTOS) - Modbus RTU and TCP master and slave library for STM32 microcontrollers using the Cube HAL and FreeRTOS.
 - [ModbusTools](https://github.com/serhmarch/ModbusTools) - Cross-platform GUI client and server simulators for Modbus TCP, UDP, RTU and ASCII.
+- [modpoll](https://github.com/top-maker/modpoll) - Command-line Modbus poller that logs readings or forwards them to an MQTT broker, usable as a Modbus-to-MQTT gateway.
 - [NModbus](https://github.com/NModbus/NModbus) - C# implementation of Modbus masters and slaves over serial RTU and ASCII, TCP and UDP.
 - [node-red-contrib-modbus](https://github.com/BiancoRoyal/node-red-contrib-modbus) - Node-RED nodes for reading and writing Modbus TCP and serial devices.
 - [Open ModScan](https://github.com/sanny32/OpenModScan) - Free Modbus master utility for Windows and Linux that polls RTU, ASCII and TCP devices and shows registers in a grid.
@@ -89,6 +90,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [node-red-contrib-opcua](https://github.com/mikakaraila/node-red-contrib-opcua) - Node-RED nodes for OPC UA clients and servers, based on node-opcua.
 - [OPC PLC](https://github.com/Azure-Samples/iot-edge-opc-plc) - OPC UA server simulator with nodes that generate random, ramping and anomalous data for testing.
 - [OPC Publisher](https://github.com/Azure/Industrial-IoT) - Edge module that subscribes to OPC UA servers and publishes the data as OPC UA PubSub messages to Azure IoT Hub or MQTT.
+- [opcilloscope](https://github.com/SquareWaveSystems/opcilloscope) - Terminal OPC UA client for browsing, subscribing to and plotting server data on Windows, Linux and macOS.
 - [opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio) - Asyncio-based OPC UA client and server library for Python, published as asyncua.
 - [opcua-client-gui](https://github.com/FreeOpcUa/opcua-client-gui) - Desktop OPC UA client for browsing address spaces, reading, writing and subscribing to nodes.
 - [opcua-commander](https://github.com/node-opcua/opcua-commander) - Terminal-based OPC UA client for browsing and monitoring nodes, built on node-opcua.
@@ -152,6 +154,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 
 ### EtherCAT and PROFINET
 
+- [CherryECAT](https://github.com/cherry-embedded/CherryECAT) - Small, low-jitter EtherCAT master stack for microcontrollers running an RTOS.
 - [ethercat_driver_ros2](https://github.com/ICube-Robotics/ethercat_driver_ros2) - Hardware interface for integrating EtherCAT modules with ros2_control.
 - [EtherCrab](https://github.com/ethercrab-rs/ethercrab) - Pure Rust EtherCAT main device that runs in std and no_std environments.
 - [IgH EtherCAT Master](https://gitlab.com/etherlab.org/ethercat) - EtherCAT main device for Linux, implemented as kernel modules for real-time applications.
@@ -243,6 +246,7 @@ _Soft PLCs, IEC 61131-3 and IEC 61499 tooling, motion control, CNC and industria
 - [CODESYS](https://www.codesys.com/) `Commercial` - Vendor-independent IEC 61131-3 development system and soft PLC runtime used by hundreds of controller manufacturers.
 - [Eclipse 4diac FORTE](https://github.com/eclipse-4diac/4diac-forte) - Small, portable IEC 61499 runtime environment for embedded controllers and PCs, programmed from 4diac IDE.
 - [Eclipse 4diac IDE](https://github.com/eclipse-4diac/4diac-ide) - Engineering tool for distributed control applications based on the IEC 61499 function block standard.
+- [IronPLC](https://github.com/ironplc/ironplc) - IEC 61131-3 compiler, runtime and VS Code extension written in Rust for off-the-shelf hardware.
 - [OpenPLC Editor](https://github.com/Autonomy-Logic/openplc-editor) - Cross-platform IEC 61131-3 IDE for writing ladder, structured text and other programs and deploying them to OpenPLC runtimes.
 - [OpenPLC Runtime](https://github.com/Autonomy-Logic/openplc-runtime) - Headless soft PLC that runs IEC 61131-3 programs on standard computers with deterministic scan cycles, controlled from OpenPLC Editor.
 - [ProviewR](https://www.proviewr.se/) - Integrated process control and automation system for Linux PCs, originally developed by Mandator and SSAB Oxelösund.
@@ -270,6 +274,7 @@ _Soft PLCs, IEC 61131-3 and IEC 61499 tooling, motion control, CNC and industria
 - [LinuxCNC](https://github.com/LinuxCNC/linuxcnc) - Real-time machine controller for mills, lathes, plasma and laser cutters, robot arms and hexapods, running on Linux.
 - [MotoROS2](https://github.com/Yaskawa-Global/motoros2) - ROS 2 interface that runs on Yaskawa Motoman robot controllers, built on micro-ROS.
 - [MoveIt 2](https://github.com/moveit/moveit2) - Motion planning, manipulation and collision checking framework for robot arms on ROS 2.
+- [MTConnect C++ Agent](https://github.com/mtconnect/cppagent) - Reference MTConnect agent that collects machine tool data over SHDR, JSON or MQTT and serves it as MTConnect XML or JSON.
 - [Open-RMF](https://github.com/open-rmf/rmf) - Framework for coordinating fleets of mobile robots from different vendors with shared doors, lifts and traffic lanes.
 - [OpenPnP](https://github.com/openpnp/openpnp) - Machine control software and hardware designs for SMT pick and place machines, with vision-based part alignment.
 - [ROS-Industrial](https://rosindustrial.org/) - Open source project that extends ROS to industrial robots and manufacturing, with drivers, planners and training.
