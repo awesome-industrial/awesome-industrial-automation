@@ -90,6 +90,9 @@ sections:
       - name: S2OPC
         url: https://gitlab.com/systerel/S2OPC
         description: Safety and security oriented OPC UA toolkit in C, designed with embedded devices in mind.
+      - name: opcua-esp32
+        url: https://github.com/cmbahadir/opcua-esp32
+        description: Example OPC UA server for ESP32 boards built on open62541 and ESP-IDF, exposing relays and a temperature sensor as nodes.
       - name: opcua-client-gui
         url: https://github.com/FreeOpcUa/opcua-client-gui
         description: Desktop OPC UA client for browsing address spaces, reading, writing and subscribing to nodes.
@@ -150,6 +153,9 @@ sections:
       - name: MQTTX
         url: https://github.com/emqx/MQTTX
         description: Cross-platform MQTT 5.0 client for the desktop, the command line and the browser.
+      - name: MQTT Viewer
+        url: https://github.com/mqtt-viewer/mqtt-viewer
+        description: Desktop MQTT client with a live topic tree, message timeline, charting and Sparkplug B payload decoding.
       - name: Sparkplug
         url: https://github.com/eclipse-sparkplug/sparkplug
         description: Eclipse specification and compatibility kit for stateful MQTT topics and payloads in industrial systems.

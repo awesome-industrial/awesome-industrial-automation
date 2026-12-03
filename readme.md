@@ -94,6 +94,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio) - Asyncio-based OPC UA client and server library for Python, published as asyncua.
 - [opcua-client-gui](https://github.com/FreeOpcUa/opcua-client-gui) - Desktop OPC UA client for browsing address spaces, reading, writing and subscribing to nodes.
 - [opcua-commander](https://github.com/node-opcua/opcua-commander) - Terminal-based OPC UA client for browsing and monitoring nodes, built on node-opcua.
+- [opcua-esp32](https://github.com/cmbahadir/opcua-esp32) - Example OPC UA server for ESP32 boards built on open62541 and ESP-IDF, exposing relays and a temperature sensor as nodes.
 - [open62541](https://github.com/open62541/open62541) - OPC UA client and server SDK in C99 with PubSub support, suitable for embedded targets.
 - [open62541pp](https://github.com/open62541pp/open62541pp) - C++17 wrapper of open62541 with high-level client, server and node classes and an async API.
 - [S2OPC](https://gitlab.com/systerel/S2OPC) - Safety and security oriented OPC UA toolkit in C, designed with embedded devices in mind.
@@ -111,6 +112,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [Eclipse Tahu](https://github.com/eclipse-tahu/tahu) - Reference Sparkplug B implementations in Java, C, C#, Python and JavaScript, plus Node-RED nodes.
 - [HiveMQ MQTT Client](https://github.com/hivemq/hivemq-mqtt-client) - Java client library for MQTT 5.0 and 3.1.1 with reactive, asynchronous and blocking APIs.
 - [MQTT CLI](https://github.com/hivemq/mqtt-cli) - Command-line MQTT 5.0 and 3.1.1 client for publishing, subscribing and testing brokers.
+- [MQTT Viewer](https://github.com/mqtt-viewer/mqtt-viewer) - Desktop MQTT client with a live topic tree, message timeline, charting and Sparkplug B payload decoding.
 - [MQTT.js](https://github.com/mqttjs/MQTT.js) - MQTT client for Node.js and the browser over TCP, TLS and WebSockets.
 - [MQTTnet](https://github.com/dotnet/MQTTnet) - MQTT client and server library for .NET.
 - [MQTTX](https://github.com/emqx/MQTTX) - Cross-platform MQTT 5.0 client for the desktop, the command line and the browser.
@@ -197,6 +199,7 @@ _Gateways, brokers and platforms that move plant data from machines to the syste
 - [EdgeX Foundry](https://github.com/edgexfoundry/edgex-go) - Vendor-neutral microservice framework for edge data collection, with device services for Modbus, BACnet, MQTT and more.
 - [Fledge](https://github.com/fledge-iot/fledge) - Edge platform that collects, processes and forwards sensor and machine data through pluggable south and north services.
 - [FlowFuse](https://github.com/FlowFuse/flowfuse) - Platform for deploying, managing and scaling Node-RED instances across edge devices and teams.
+- [FreeIOE](https://github.com/freeioe/freeioe) - Lua edge computing framework for industrial gateways, with example apps for Modbus, OPC UA, S7, EtherNet/IP, Melsec and Fanuc Focas.
 - [HiveMQ Edge](https://github.com/hivemq/hivemq-edge) - Edge gateway and MQTT broker that translates OPC UA, Modbus, EtherNet/IP and S7 data into MQTT.
 - [Ignition Edge](https://inductiveautomation.com/ignition/edge) `Commercial` - Edge editions of the Ignition platform for device connectivity, local HMI and MQTT publishing at the machine.
 - [IoT DC3](https://github.com/pnoker/iot-dc3) - Spring Cloud based IoT platform with protocol drivers for Modbus, OPC UA, S7 and MQTT, from edge data collection to cloud delivery.
@@ -347,6 +350,7 @@ _Storing, modeling and simulating plant data._
 - [AVEVA PI System](https://www.aveva.com/en/products/aveva-pi-system/) `Commercial` - Plant historian formerly known as OSIsoft PI, a common reference point for collecting and contextualizing process data.
 - [CrateDB](https://github.com/crate/crate) - Distributed SQL database for large volumes of machine and sensor data, with full-text search and dynamic schemas.
 - [InfluxDB](https://github.com/influxdata/influxdb) - Time series database for metrics and sensor data, often paired with Telegraf for collection from OPC UA, Modbus and MQTT.
+- [Kotori](https://github.com/daq-tools/kotori) - Telemetry data historian that takes measurements over MQTT and HTTP, stores them in InfluxDB and creates Grafana dashboards automatically.
 - [openHistorian](https://github.com/GridProtectionAlliance/openHistorian) - Time series historian from the Grid Protection Alliance, used for high-rate synchrophasor and SCADA data in power systems.
 - [QuestDB](https://github.com/questdb/questdb) - Column-oriented time series database with SQL, fast ingestion over the InfluxDB line protocol and PostgreSQL wire compatibility.
 - [ReductStore](https://github.com/reductstore/reductstore) - Time-indexed storage for blobs such as images, vibration data and logs from robots and industrial IoT, with quotas and replication.
@@ -427,6 +431,7 @@ _Machine learning on machine data, AI agents that talk to the plant, and the dat
 - [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad) - Images of industrial objects and textures with pixel-level defect annotations for unsupervised anomaly detection.
 - [NASA PCoE Data Set Repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/) - Run-to-failure prognostics data, including the C-MAPSS turbofan, bearing, battery and milling sets.
 - [Paderborn Bearing DataCenter](https://mb.uni-paderborn.de/en/kat/research/bearing-datacenter) - Motor current and vibration data from bearings with artificial and real damage, recorded at Paderborn University.
+- [PdMData](https://github.com/kokikwbt/predictive-maintenance) - Python toolkit that downloads, loads and plots public predictive maintenance datasets such as C-MAPSS and IMS through one API.
 - [SECOM](https://archive.ics.uci.edu/dataset/179/secom) - Semiconductor production line sensor readings labeled pass or fail, a common feature selection benchmark.
 - [SKAB](https://github.com/waico/SKAB) - Skoltech Anomaly Benchmark of sensor data from a water circulation testbed with labeled faults and changepoints.
 - [Tennessee Eastman Process Simulation Data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/6C3JR1) - Large simulated runs of the Tennessee Eastman chemical process with normal operation and 20 fault types.

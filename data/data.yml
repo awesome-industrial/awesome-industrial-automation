@@ -31,6 +31,9 @@ sections:
       - name: ReductStore
         url: https://github.com/reductstore/reductstore
         description: Time-indexed storage for blobs such as images, vibration data and logs from robots and industrial IoT, with quotas and replication.
+      - name: Kotori
+        url: https://github.com/daq-tools/kotori
+        description: Telemetry data historian that takes measurements over MQTT and HTTP, stores them in InfluxDB and creates Grafana dashboards automatically.
       - name: AVEVA PI System
         url: https://www.aveva.com/en/products/aveva-pi-system/
         commercial: true

@@ -72,6 +72,9 @@ sections:
       - name: awesome-industrial-datasets
         url: https://github.com/jonathanwvd/awesome-industrial-datasets
         description: Curated collection of public industrial datasets, grouped by domain and task.
+      - name: PdMData
+        url: https://github.com/kokikwbt/predictive-maintenance
+        description: Python toolkit that downloads, loads and plots public predictive maintenance datasets such as C-MAPSS and IMS through one API.
       - name: NASA PCoE Data Set Repository
         url: https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/
         description: Run-to-failure prognostics data, including the C-MAPSS turbofan, bearing, battery and milling sets.

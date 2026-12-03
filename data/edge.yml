@@ -52,6 +52,9 @@ sections:
       - name: IoT DC3
         url: https://github.com/pnoker/iot-dc3
         description: Spring Cloud based IoT platform with protocol drivers for Modbus, OPC UA, S7 and MQTT, from edge data collection to cloud delivery.
+      - name: FreeIOE
+        url: https://github.com/freeioe/freeioe
+        description: Lua edge computing framework for industrial gateways, with example apps for Modbus, OPC UA, S7, EtherNet/IP, Melsec and Fanuc Focas.
       - name: HiveMQ Edge
         url: https://github.com/hivemq/hivemq-edge
         description: Edge gateway and MQTT broker that translates OPC UA, Modbus, EtherNet/IP and S7 data into MQTT.
