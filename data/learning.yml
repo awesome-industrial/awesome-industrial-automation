@@ -86,6 +86,10 @@ sections:
       - name: MQTT Essentials
         url: https://www.hivemq.com/mqtt/
         description: HiveMQ tutorial series on MQTT concepts, from publish and subscribe to QoS, retained messages and sessions.
+      - name: Legacy machine data handoff worksheet (German)
+        url: https://anesda-nord.de/maschinenanbindung-checkliste#datenbeispiel
+        description: German worksheet and browser-only CSV example for planning legacy-machine data handoffs and handling repeated or conflicting production messages.
+        commercial: true
   - title: YouTube Channels
     items:
       - name: RealPars
