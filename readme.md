@@ -489,6 +489,7 @@ _Standards, books, courses and the places where automation engineers talk shop._
 - [Control Bootcamp](https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m) - Steve Brunton's video lecture series on state-space control, LQR and Kalman filters.
 - [Control Tutorials for MATLAB and Simulink](https://ctms.engin.umich.edu/CTMS/) - University of Michigan tutorials on modeling, PID, root locus, frequency and state-space design with worked examples.
 - [Inductive University](https://inductiveuniversity.com/) - Free video courses on SCADA, HMI and MES development with Ignition.
+- [Legacy machine data handoff worksheet (German)](https://anesda-nord.de/maschinenanbindung-checkliste#datenbeispiel) `Commercial` - German worksheet and browser-only CSV example for planning legacy-machine data handoffs and handling repeated or conflicting production messages.
 - [MQTT Essentials](https://www.hivemq.com/mqtt/) - HiveMQ tutorial series on MQTT concepts, from publish and subscribe to QoS, retained messages and sessions.
 - [Siemens Automation Cooperates with Education](https://www.siemens.com/sce) - Siemens education program with free learn and training documents for PLC, HMI and drive programming in TIA Portal.
 - [Socratic Instrumentation](https://www.ibiblio.org/kuphaldt/socratic/sinst/) - Free instrumentation and process control course by Tony Kuphaldt, including the Lessons In Industrial Instrumentation textbook.
