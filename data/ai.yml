@@ -41,6 +41,9 @@ sections:
         url: https://www.mathworks.com/products/predictive-maintenance.html
         commercial: true
         description: MATLAB toolbox for designing condition indicators, fault classifiers and remaining useful life models.
+      - name: Industrial AI Toolkit
+        url: https://github.com/10amr/industrial-ai-python-labs
+        description: Provides a dependency-free Python CLI for robust sensor anomaly screening and reproducible synthetic benchmarks.
   - title: AI Agents and LLMs for OT
     items:
       - name: Proxus Industrial MCP Server

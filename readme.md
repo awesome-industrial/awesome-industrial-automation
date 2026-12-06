@@ -401,6 +401,7 @@ _Machine learning on machine data, AI agents that talk to the plant, and the dat
 - [Alibi Detect](https://github.com/SeldonIO/alibi-detect) - Outlier, adversarial and drift detection algorithms for tabular data, time series and images.
 - [Anomalib](https://github.com/open-edge-platform/anomalib) - Deep learning library for visual anomaly detection, used to train and deploy surface defect inspection models.
 - [Darts](https://github.com/unit8co/darts) - Python library for forecasting and anomaly detection on time series with statistical and deep learning models.
+- [Industrial AI Toolkit](https://github.com/10amr/industrial-ai-python-labs) - Provides a dependency-free Python CLI for robust sensor anomaly screening and reproducible synthetic benchmarks.
 - [Orion](https://github.com/sintel-dev/Orion) - Unsupervised time series anomaly detection library from MIT with ready-made pipelines and a benchmark.
 - [Predictive Maintenance Toolbox](https://www.mathworks.com/products/predictive-maintenance.html) `Commercial` - MATLAB toolbox for designing condition indicators, fault classifiers and remaining useful life models.
 - [ProgPy](https://github.com/nasa/progpy) - NASA prognostics framework for physics-based and data-driven remaining useful life estimation.
