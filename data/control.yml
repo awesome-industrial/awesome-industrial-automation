@@ -111,3 +111,9 @@ sections:
       - name: MTConnect C++ Agent
         url: https://github.com/mtconnect/cppagent
         description: Reference MTConnect agent that collects machine tool data over SHDR, JSON or MQTT and serves it as MTConnect XML or JSON.
+      - name: MTConnect.NET
+        url: https://github.com/TrakHound/MTConnect.NET
+        description: C# library for building MTConnect agents, adapters and clients, with prebuilt agents and MQTT support.
+      - name: linuxcnc-grpc
+        url: https://github.com/dougcalobrisi/linuxcnc-grpc
+        description: Network API for LinuxCNC, a gRPC server that streams machine status and accepts commands, with Python, Go, Node.js and Rust clients.

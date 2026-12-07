@@ -55,3 +55,5 @@ MichielVanwelsenaere/HomeAutomation.CoDeSys3
 dengxiaoning/cesium_dev_kit
 nikonikoCW/Meteor3DEditor
 selmux/Alhasawi-ICS-OT-Security-projetcs
+therealMRBK/NextFloor
+Traeger-GmbH/opcuanet-samples

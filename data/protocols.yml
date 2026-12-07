@@ -61,6 +61,9 @@ sections:
       - name: modpoll
         url: https://github.com/top-maker/modpoll
         description: Command-line Modbus poller that logs readings or forwards them to an MQTT broker, usable as a Modbus-to-MQTT gateway.
+      - name: Modbux
+        url: https://github.com/ploxc/modbux
+        description: Desktop Modbus client and server simulator for Windows, macOS and Linux over TCP, RTU and RTU over TCP.
   - title: OPC UA
     items:
       - name: open62541
@@ -121,6 +124,9 @@ sections:
       - name: opcilloscope
         url: https://github.com/SquareWaveSystems/opcilloscope
         description: Terminal OPC UA client for browsing, subscribing to and plotting server data on Windows, Linux and macOS.
+      - name: UA-EdgeTranslator
+        url: https://github.com/OPCFoundation/UA-EdgeTranslator
+        description: OPC Foundation edge app that translates proprietary device protocols to OPC UA, using W3C WoT thing descriptions for the mapping.
   - title: MQTT and Sparkplug
     items:
       - name: Eclipse Paho Python
@@ -292,6 +298,9 @@ sections:
       - name: c104
         url: https://github.com/Fraunhofer-FIT-DIEN/iec104-python
         description: Python module for simulating IEC 60870-5-104 SCADA and RTU communication.
+      - name: QTester104
+        url: https://github.com/riclolsen/qtester104
+        description: Desktop tester for IEC 60870-5-104 that acts as a master to poll, monitor and send commands to substation and RTU equipment.
       - name: CoMPAS OpenSCD
         url: https://github.com/com-pas/compas-open-scd
         description: Browser-based editor for IEC 61850-6 substation configuration (SCL) files.

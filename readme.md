@@ -72,6 +72,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [modbus-serial](https://github.com/yaacov/node-modbus-serial) - Pure JavaScript Modbus RTU and TCP client and server for Node.js.
 - [Modbus-STM32-HAL-FreeRTOS](https://github.com/alejoseb/Modbus-STM32-HAL-FreeRTOS) - Modbus RTU and TCP master and slave library for STM32 microcontrollers using the Cube HAL and FreeRTOS.
 - [ModbusTools](https://github.com/serhmarch/ModbusTools) - Cross-platform GUI client and server simulators for Modbus TCP, UDP, RTU and ASCII.
+- [Modbux](https://github.com/ploxc/modbux) - Desktop Modbus client and server simulator for Windows, macOS and Linux over TCP, RTU and RTU over TCP.
 - [modpoll](https://github.com/top-maker/modpoll) - Command-line Modbus poller that logs readings or forwards them to an MQTT broker, usable as a Modbus-to-MQTT gateway.
 - [NModbus](https://github.com/NModbus/NModbus) - C# implementation of Modbus masters and slaves over serial RTU and ASCII, TCP and UDP.
 - [node-red-contrib-modbus](https://github.com/BiancoRoyal/node-red-contrib-modbus) - Node-RED nodes for reading and writing Modbus TCP and serial devices.
@@ -99,6 +100,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [open62541pp](https://github.com/open62541pp/open62541pp) - C++17 wrapper of open62541 with high-level client, server and node classes and an async API.
 - [S2OPC](https://gitlab.com/systerel/S2OPC) - Safety and security oriented OPC UA toolkit in C, designed with embedded devices in mind.
 - [UA-.NETStandard](https://github.com/OPCFoundation/UA-.NETStandard) - OPC Foundation reference stack for building OPC UA clients and servers in .NET.
+- [UA-EdgeTranslator](https://github.com/OPCFoundation/UA-EdgeTranslator) - OPC Foundation edge app that translates proprietary device protocols to OPC UA, using W3C WoT thing descriptions for the mapping.
 - [UA-ModelCompiler](https://github.com/OPCFoundation/UA-ModelCompiler) - Generates NodeSet files and C# or ANSI C code from OPC UA information model designs.
 - [UA-Nodeset](https://github.com/OPCFoundation/UA-Nodeset) - NodeSet XML files for the OPC UA core information model and companion specifications.
 - [UaExpert](https://www.unified-automation.com/products/development-tools/uaexpert.html) `Commercial` - Free-of-charge OPC UA test client for browsing, data access, alarms, history and method calls.
@@ -173,6 +175,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [lib60870](https://github.com/mz-automation/lib60870) - C library for the IEC 60870-5-101 and 104 telecontrol protocols used alongside DNP3 in utilities.
 - [lib60870.NET](https://github.com/mz-automation/lib60870.NET) - C# implementation of the IEC 60870-5-101 and 104 protocols.
 - [libIEC61850](https://github.com/mz-automation/libiec61850) - C library for IEC 61850 MMS, GOOSE and Sampled Values clients and servers.
+- [QTester104](https://github.com/riclolsen/qtester104) - Desktop tester for IEC 60870-5-104 that acts as a master to poll, monitor and send commands to substation and RTU equipment.
 - [stepfunc dnp3](https://github.com/stepfunc/dnp3) - DNP3 (IEEE 1815) implementation in Rust with bindings for C, C++, .NET and Java.
 
 ### Multi-protocol Libraries
@@ -275,9 +278,11 @@ _Soft PLCs, IEC 61131-3 and IEC 61499 tooling, motion control, CNC and industria
 - [grblHAL](https://github.com/grblHAL/core) - G-code interpreter and CNC motion controller for 32-bit microcontrollers, with a hardware abstraction layer and plugin system.
 - [KUKA ROS 2 Drivers](https://github.com/kroshu/kuka_drivers) - ROS 2 drivers for KUKA robots running KSS, iiQKA or Sunrise controllers.
 - [LinuxCNC](https://github.com/LinuxCNC/linuxcnc) - Real-time machine controller for mills, lathes, plasma and laser cutters, robot arms and hexapods, running on Linux.
+- [linuxcnc-grpc](https://github.com/dougcalobrisi/linuxcnc-grpc) - Network API for LinuxCNC, a gRPC server that streams machine status and accepts commands, with Python, Go, Node.js and Rust clients.
 - [MotoROS2](https://github.com/Yaskawa-Global/motoros2) - ROS 2 interface that runs on Yaskawa Motoman robot controllers, built on micro-ROS.
 - [MoveIt 2](https://github.com/moveit/moveit2) - Motion planning, manipulation and collision checking framework for robot arms on ROS 2.
 - [MTConnect C++ Agent](https://github.com/mtconnect/cppagent) - Reference MTConnect agent that collects machine tool data over SHDR, JSON or MQTT and serves it as MTConnect XML or JSON.
+- [MTConnect.NET](https://github.com/TrakHound/MTConnect.NET) - C# library for building MTConnect agents, adapters and clients, with prebuilt agents and MQTT support.
 - [Open-RMF](https://github.com/open-rmf/rmf) - Framework for coordinating fleets of mobile robots from different vendors with shared doors, lifts and traffic lanes.
 - [OpenPnP](https://github.com/openpnp/openpnp) - Machine control software and hardware designs for SMT pick and place machines, with vision-based part alignment.
 - [ROS-Industrial](https://rosindustrial.org/) - Open source project that extends ROS to industrial robots and manufacturing, with drivers, planners and training.
