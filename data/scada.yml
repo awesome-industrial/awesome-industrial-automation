@@ -29,6 +29,9 @@ sections:
         url: https://inductiveautomation.com/ignition/
         description: Industrial application platform for SCADA, HMI, alarming and historian, licensed per server with unlimited tags and clients.
         commercial: true
+      - name: Voltrus SCADA
+        url: https://github.com/VoltrusID/voltrus-scada
+        description: Self-hosted SCADA in a single Rust binary with PLC drivers, historian, alarms, dashboards and a built-in MCP server.
   - title: Dashboards and Visualization
     items:
       - name: Grafana

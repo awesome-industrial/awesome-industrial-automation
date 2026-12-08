@@ -303,6 +303,7 @@ _Supervisory control, operator screens and plant dashboards._
 - [PyScada](https://github.com/pyscada/PyScada) - Django-based SCADA system with an HTML5 HMI and plugins for Modbus, OPC UA, BACnet, VISA, 1-Wire and other data sources.
 - [Rapid SCADA](https://github.com/RapidScada/scada-v6) - Modular .NET platform for monitoring and control systems, with drivers, archives, web-based operator interface and distributed nodes.
 - [Scada-LTS](https://github.com/SCADA-LTS/Scada-LTS) - Web-based, multi-platform SCADA system in Java, continuing the ScadaBR and Mango lineage with data sources, alarms and graphical views.
+- [Voltrus SCADA](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA in a single Rust binary with PLC drivers, historian, alarms, dashboards and a built-in MCP server.
 
 ### Dashboards and Visualization
 
