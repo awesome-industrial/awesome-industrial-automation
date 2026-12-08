@@ -186,6 +186,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [iot-communication](https://github.com/xingshuangs/iot-communication) - Java library for the Siemens S7, Modbus and Mitsubishi MELSEC protocols.
 - [IoTClient](https://github.com/zhaopeiym/IoTClient) - Library for .NET Standard covering Modbus, Siemens S7, Mitsubishi, Omron FINS and Allen-Bradley PLC communication.
 - [Proxus Drivers](https://github.com/proxus-io/proxus-drivers) - Modbus and OPC UA client drivers for .NET, Native AOT compatible and without third-party dependencies.
+- [Voltrus Explorers](https://github.com/VoltrusID/voltrus-explorers) - Mac desktop clients and device simulators for Modbus, BACnet, DNP3, EtherNet/IP, S7, OPC UA, MQTT, CAN, EtherCAT and SECS/GEM.
 - [Wireshark](https://www.wireshark.org/) - Packet analyzer with dissectors for Modbus, OPC UA, S7comm, EtherNet/IP, BACnet, EtherCAT, PROFINET, DNP3 and IEC 61850.
 - [xTools](https://github.com/x-tools-author/x-tools) - Qt desktop debugging tool for serial, TCP, UDP, WebSocket, Modbus, CAN bus and MQTT links, with Lua and JavaScript scripting.
 

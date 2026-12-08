@@ -330,3 +330,6 @@ sections:
       - name: ICSNPP
         url: https://github.com/cisagov/ICSNPP
         description: Zeek parsers for industrial protocols including BACnet, DNP3, EtherCAT, EtherNet/IP, Modbus, OPC UA, PROFINET and S7comm.
+      - name: Voltrus Explorers
+        url: https://github.com/VoltrusID/voltrus-explorers
+        description: Mac desktop clients and device simulators for Modbus, BACnet, DNP3, EtherNet/IP, S7, OPC UA, MQTT, CAN, EtherCAT and SECS/GEM.
