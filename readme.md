@@ -65,6 +65,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [digitalpetri modbus](https://github.com/digitalpetri/modbus) - Java 17+ library for Modbus TCP, Modbus TCP Security and Modbus RTU over serial or TCP.
 - [FluentModbus](https://github.com/Apollo3zehn/FluentModbus) - Lightweight Modbus TCP and RTU client and server for .NET.
 - [j2mod](https://github.com/steveohara/j2mod) - Java Modbus library with master and slave support over TCP, UDP and serial lines.
+- [LearnSCADA Sim](https://github.com/cbvance/learnscadasim-releases) `Commercial` - Offline Modbus TCP device simulator for Windows and Docker that serves up to 20 devices from their register maps; free read-only, licensed writes.
 - [libmodbus](https://github.com/stephane/libmodbus) - Portable C library for Modbus RTU and TCP masters and slaves on Linux, macOS, FreeBSD and Windows.
 - [mbpoll](https://github.com/epsilonrt/mbpoll) - Command-line utility to read and write Modbus RTU or TCP slaves from a terminal.
 - [mbusd](https://github.com/3cky/mbusd) - Gateway daemon that bridges Modbus TCP clients to Modbus RTU devices on RS-232 or RS-485 lines.

@@ -64,6 +64,10 @@ sections:
       - name: Modbux
         url: https://github.com/ploxc/modbux
         description: Desktop Modbus client and server simulator for Windows, macOS and Linux over TCP, RTU and RTU over TCP.
+      - name: LearnSCADA Sim
+        url: https://github.com/cbvance/learnscadasim-releases
+        description: Offline Modbus TCP device simulator for Windows and Docker that serves up to 20 devices from their register maps; free read-only, licensed writes.
+        commercial: true
   - title: OPC UA
     items:
       - name: open62541
