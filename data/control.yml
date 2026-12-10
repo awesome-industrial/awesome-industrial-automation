@@ -58,6 +58,9 @@ sections:
       - name: vscode-st
         url: https://github.com/Serhioromano/vscode-st
         description: Visual Studio Code extension with syntax highlighting, snippets and a beta formatter for IEC 61131-3 structured text.
+      - name: cds-text-sync
+        url: https://github.com/ArthurkaX/cds-text-sync
+        description: Exports CODESYS projects to Structured Text files for Git, diffs and external editors, and imports changes back into the IDE.
       - name: Twinpack
         url: https://github.com/Zeugwerk/Twinpack
         description: Package manager for TwinCAT libraries with IDE integration, using its own server or any NuGet feed as package source.

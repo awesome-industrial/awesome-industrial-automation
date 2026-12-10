@@ -85,6 +85,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 ### OPC UA
 
 - [async-opcua](https://github.com/FreeOpcUa/async-opcua) - OPC UA client and server implementation in Rust.
+- [awcullen/opcua](https://github.com/awcullen/opcua) - OPC UA client and server library in Go with secure channels and binary encoding.
 - [Eclipse Milo](https://github.com/eclipse-milo/milo) - Java implementation of OPC UA with client and server SDKs.
 - [gopcua](https://github.com/gopcua/opcua) - Native Go OPC UA library focused on client applications.
 - [node-opcua](https://github.com/node-opcua/node-opcua) - OPC UA client and server SDK for Node.js, written in TypeScript.
@@ -113,6 +114,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [Eclipse Paho Python](https://github.com/eclipse-paho/paho.mqtt.python) - MQTT 3.1, 3.1.1 and 5.0 client library for Python.
 - [Eclipse Tahu](https://github.com/eclipse-tahu/tahu) - Reference Sparkplug B implementations in Java, C, C#, Python and JavaScript, plus Node-RED nodes.
 - [HiveMQ MQTT Client](https://github.com/hivemq/hivemq-mqtt-client) - Java client library for MQTT 5.0 and 3.1.1 with reactive, asynchronous and blocking APIs.
+- [HiveMQtt](https://github.com/hivemq/hivemq-mqtt-client-dotnet) - MQTT 5.0 client for .NET with a Sparkplug B extension for host applications and edge nodes.
 - [MQTT CLI](https://github.com/hivemq/mqtt-cli) - Command-line MQTT 5.0 and 3.1.1 client for publishing, subscribing and testing brokers.
 - [MQTT Viewer](https://github.com/mqtt-viewer/mqtt-viewer) - Desktop MQTT client with a live topic tree, message timeline, charting and Sparkplug B payload decoding.
 - [MQTT.js](https://github.com/mqttjs/MQTT.js) - MQTT client for Node.js and the browser over TCP, TLS and WebSockets.
@@ -260,6 +262,7 @@ _Soft PLCs, IEC 61131-3 and IEC 61499 tooling, motion control, CNC and industria
 ### IEC 61131-3 Tooling
 
 - [blark](https://github.com/klauer/blark) - Python parser for Beckhoff TwinCAT structured text and project files, with an experimental code formatter.
+- [cds-text-sync](https://github.com/ArthurkaX/cds-text-sync) - Exports CODESYS projects to Structured Text files for Git, diffs and external editors, and imports changes back into the IDE.
 - [CfUnit](https://forge.codesys.com/lib/counit/home/Home/) - Unit testing library for CODESYS projects, ported from TcUnit.
 - [IEC Checker](https://github.com/iec-checker/iec-checker) - Static analyzer for IEC 61131-3 programs that finds bugs and enforces the PLCopen coding guidelines.
 - [l5x](https://github.com/jvalenzuela/l5x) - Python module for reading and modifying Rockwell RSLogix and Studio 5000 L5X export files.

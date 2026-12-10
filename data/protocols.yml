@@ -87,6 +87,9 @@ sections:
       - name: gopcua
         url: https://github.com/gopcua/opcua
         description: Native Go OPC UA library focused on client applications.
+      - name: awcullen/opcua
+        url: https://github.com/awcullen/opcua
+        description: OPC UA client and server library in Go with secure channels and binary encoding.
       - name: async-opcua
         url: https://github.com/FreeOpcUa/async-opcua
         description: OPC UA client and server implementation in Rust.
@@ -144,6 +147,9 @@ sections:
       - name: MQTTnet
         url: https://github.com/dotnet/MQTTnet
         description: MQTT client and server library for .NET.
+      - name: HiveMQtt
+        url: https://github.com/hivemq/hivemq-mqtt-client-dotnet
+        description: MQTT 5.0 client for .NET with a Sparkplug B extension for host applications and edge nodes.
       - name: HiveMQ MQTT Client
         url: https://github.com/hivemq/hivemq-mqtt-client
         description: Java client library for MQTT 5.0 and 3.1.1 with reactive, asynchronous and blocking APIs.
