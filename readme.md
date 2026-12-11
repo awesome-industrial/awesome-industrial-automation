@@ -434,6 +434,7 @@ _Machine learning on machine data, AI agents that talk to the plant, and the dat
 
 - [AI4I 2020 Predictive Maintenance Dataset](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset) - Synthetic milling machine data with process conditions, tool wear and five labeled failure modes.
 - [awesome-industrial-datasets](https://github.com/jonathanwvd/awesome-industrial-datasets) - Curated collection of public industrial datasets, grouped by domain and task.
+- [China Manufacturing Industry Knowledge Base](https://zhizaofde.com/en/kb/) - Open CC BY 4.0 v0.1 bilingual corpus covering 31 GB/T 4754-2017 manufacturing categories and 51 Chinese industrial sectors (714 Markdown docs).
 - [CWRU Bearing Data Center](https://engineering.case.edu/bearingdatacenter) - Vibration data from healthy and seeded-fault ball bearings at Case Western Reserve University, a standard fault diagnosis benchmark.
 - [MIMII](https://zenodo.org/records/3384388) - Sound recordings of normal and malfunctioning valves, pumps, fans and slide rails from Hitachi.
 - [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad) - Images of industrial objects and textures with pixel-level defect annotations for unsupervised anomaly detection.

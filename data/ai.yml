@@ -105,3 +105,6 @@ sections:
       - name: SKAB
         url: https://github.com/waico/SKAB
         description: Skoltech Anomaly Benchmark of sensor data from a water circulation testbed with labeled faults and changepoints.
+      - name: China Manufacturing Industry Knowledge Base
+        url: https://zhizaofde.com/en/kb/
+        description: Open CC BY 4.0 v0.1 bilingual corpus covering 31 GB/T 4754-2017 manufacturing categories and 51 Chinese industrial sectors (714 Markdown docs).
