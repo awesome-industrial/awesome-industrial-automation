@@ -103,7 +103,7 @@ sections:
         description: Configurable Modbus TCP server in a Docker image for simulating devices and debugging clients.
       - name: ProtoForge
         url: https://github.com/suoten/ProtoForge
-        description: Web-based simulator for Modbus, S7, OPC UA, BACnet, MQTT and other protocols, with device templates and fault injection for testing gateways and SCADA.
+        description: Web-based simulator for 39 industrial protocols (Modbus TCP/RTU, S7, OPC UA, IEC 104/61850, DNP3, BACnet, FANUC FOCAS, GB28181), with 138+ device templates, fault injection, record & replay, an MCP server for AI assistants, and CI test gate — for zero-hardware SCADA/gateway testing.
       - name: EMS Simulate
         url: https://github.com/600888/ems_simulate
         description: Simulator for energy storage and power devices such as PCS, BMS and meters over Modbus, IEC 60870-5-101/104, IEC 61850, DNP3, DL/T 645 and OPC UA.
