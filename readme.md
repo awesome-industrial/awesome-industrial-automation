@@ -406,7 +406,7 @@ _Storing, modeling and simulating plant data._
 - [OpenTwins](https://github.com/ertis-research/opentwins) - Composable digital twin platform built on Eclipse Ditto, Grafana and other open components, from the University of Malaga.
 - [PathSim](https://github.com/pathsim/pathsim) - Python framework for block diagram simulation of continuous, discrete and hybrid dynamical systems, with stiff solvers and event handling.
 - [Prosys OPC UA Simulation Server](https://www.prosysopc.com/products/opc-ua-simulation-server/) `Commercial` - Free OPC UA server that publishes simulated signals for testing clients without a real device.
-- [ProtoForge](https://github.com/suoten/ProtoForge) - Web-based simulator for Modbus, S7, OPC UA, BACnet, MQTT and other protocols, with device templates and fault injection for testing gateways and SCADA.
+- [ProtoForge](https://github.com/suoten/ProtoForge) - Web-based simulator for Modbus, S7, OPC UA, IEC 104, DNP3, BACnet and other protocols, with device templates, fault injection, replay and an MCP server.
 - [SimPy](https://gitlab.com/team-simpy/simpy) - Discrete-event simulation library for Python, used to model production lines, buffers and resource use.
 
 ## Industrial AI
@@ -430,7 +430,7 @@ _Machine learning on machine data, AI agents that talk to the plant, and the dat
 
 ### AI Agents and LLMs for OT
 
-- [AssetOpsBench](https://github.com/ibm-opensource/AssetOpsBench) - IBM benchmark and framework for building and evaluating AI agents on industrial asset operations and maintenance tasks.
+- [AssetOpsBench](https://github.com/ibm-foundation/AssetOpsBench) - IBM benchmark and framework for building and evaluating AI agents on industrial asset operations and maintenance tasks.
 - [AutoPLC](https://github.com/cangkui/AutoPLC) - Research framework and benchmarks for generating vendor-specific IEC 61131-3 Structured Text with LLMs.
 - [CODESYS MCP Toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit) - MCP server that edits, compiles and tests Structured Text in CODESYS V3.5 projects through a live CODESYS session and its simulator.
 - [kukapay OPC UA MCP](https://github.com/kukapay/opcua-mcp) - Python MCP server with tools to read, write and browse nodes on an OPC UA server.
