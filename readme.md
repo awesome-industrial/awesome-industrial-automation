@@ -323,6 +323,7 @@ _Supervisory control, operator screens and plant dashboards._
 - [Grafana](https://github.com/grafana/grafana) - Dashboard and alerting platform for time series data from historians and databases, with a Canvas panel for simple P&ID-style views.
 - [JointJS](https://github.com/clientIO/joint) - SVG diagramming library for JavaScript, used to build interactive P&ID and SCADA/HMI views in web applications.
 - [meta2d.js](https://github.com/le5le-com/meta2d.js) - Data-driven 2D engine for web SCADA mimics, process diagrams and control room displays.
+- [PidStack](https://pidstack.com) `Commercial` - Industrial symbols for P&ID, electrical and automation screens as React components and SVG, plus a browser editor; some symbols are free, the rest paid.
 
 ## Manufacturing Operations
 
