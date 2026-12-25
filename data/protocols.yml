@@ -189,6 +189,9 @@ sections:
       - name: SparkplugNet
         url: https://github.com/SeppPenner/SparkplugNet
         description: Library for .NET to build Sparkplug edge nodes and host applications, built on MQTTnet.
+      - name: TopicBench
+        url: https://github.com/unipsycho/topicbench
+        description: Free, open-source desktop MQTT client for Windows and Linux that monitors several brokers at once and decodes Sparkplug B payloads.
   - title: Siemens S7
     items:
       - name: Snap7
