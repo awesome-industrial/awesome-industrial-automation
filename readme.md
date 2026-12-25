@@ -127,6 +127,7 @@ _Stacks, libraries and tools for the protocols machines speak._
 - [PubSubClient](https://github.com/knolleary/pubsubclient) - Lightweight MQTT client library for Arduino and compatible boards.
 - [Sparkplug](https://github.com/eclipse-sparkplug/sparkplug) - Eclipse specification and compatibility kit for stateful MQTT topics and payloads in industrial systems.
 - [SparkplugNet](https://github.com/SeppPenner/SparkplugNet) - Library for .NET to build Sparkplug edge nodes and host applications, built on MQTTnet.
+- [TopicBench](https://github.com/unipsycho/topicbench) - Free, open-source desktop MQTT client for Windows and Linux that monitors several brokers at once and decodes Sparkplug B payloads.
 
 ### Siemens S7
 
