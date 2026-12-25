@@ -52,3 +52,7 @@ sections:
       - name: meta2d.js
         url: https://github.com/le5le-com/meta2d.js
         description: Data-driven 2D engine for web SCADA mimics, process diagrams and control room displays.
+      - name: PidStack
+        url: https://pidstack.com
+        description: Industrial symbols for P&ID, electrical and automation screens as React components and SVG, plus a browser editor; some symbols are free, the rest paid.
+        commercial: true
