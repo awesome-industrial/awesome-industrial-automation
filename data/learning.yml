@@ -86,6 +86,9 @@ sections:
       - name: MQTT Essentials
         url: https://www.hivemq.com/mqtt/
         description: HiveMQ tutorial series on MQTT concepts, from publish and subscribe to QoS, retained messages and sessions.
+      - name: Zero Flow or Modbus Timeout? A Firmware Test
+        url: https://aubrixsystems.com/notes/modbus-zero-flow-timeout/
+        description: A Python exercise shows how a display can distinguish a valid zero from a missing reply, expire a stale sample and recover on the next valid reading.
   - title: YouTube Channels
     items:
       - name: RealPars

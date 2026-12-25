@@ -512,6 +512,7 @@ _Standards, books, courses and the places where automation engineers talk shop._
 - [MQTT Essentials](https://www.hivemq.com/mqtt/) - HiveMQ tutorial series on MQTT concepts, from publish and subscribe to QoS, retained messages and sessions.
 - [Siemens Automation Cooperates with Education](https://www.siemens.com/sce) - Siemens education program with free learn and training documents for PLC, HMI and drive programming in TIA Portal.
 - [Socratic Instrumentation](https://www.ibiblio.org/kuphaldt/socratic/sinst/) - Free instrumentation and process control course by Tony Kuphaldt, including the Lessons In Industrial Instrumentation textbook.
+- [Zero Flow or Modbus Timeout? A Firmware Test](https://aubrixsystems.com/notes/modbus-zero-flow-timeout/) - A Python exercise shows how a display can distinguish a valid zero from a missing reply, expire a stale sample and recover on the next valid reading.
 
 ### YouTube Channels
 
