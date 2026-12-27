@@ -77,6 +77,9 @@ sections:
         url: https://proxus.io/platform/
         description: Industrial data platform that connects PLCs, CNCs and OPC UA servers, models plant data in a Unified Namespace and delivers it to databases and AI.
         commercial: true
+      - name: Snet Daq
+        url: https://github.com/shunnet/Daq
+        description: Plugin-based .NET gateway that collects PLC, Modbus and OPC UA data and forwards it to MQTT, with Windows desktop and web editions.
   - title: Message Brokers
     items:
       - name: Eclipse Mosquitto
