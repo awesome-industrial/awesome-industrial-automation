@@ -221,6 +221,7 @@ _Gateways, brokers and platforms that move plant data from machines to the syste
 - [OpenRemote](https://github.com/openremote/core) - IoT platform with Modbus, MQTT and other agents, asset modelling, rules and dashboards for energy and industrial sites.
 - [Proxus](https://proxus.io/platform/) `Commercial` - Industrial data platform that connects PLCs, CNCs and OPC UA servers, models plant data in a Unified Namespace and delivers it to databases and AI.
 - [Shifu](https://github.com/Edgenesis/shifu) - Kubernetes-native framework that runs each device as a pod, with drivers for OPC UA, Modbus, MQTT and PLCs.
+- [Snet Daq](https://github.com/shunnet/Daq) - Plugin-based .NET gateway that collects PLC, Modbus and OPC UA data and forwards it to MQTT, with Windows desktop and web editions.
 - [Telegraf](https://github.com/influxdata/telegraf) - Plugin-driven data collection agent with inputs for Modbus, OPC UA, Siemens S7 and MQTT.
 - [ThingsBoard IoT Gateway](https://github.com/thingsboard/thingsboard-gateway) - Python gateway with connectors for Modbus, OPC UA, BACnet, S7, MQTT and more that forwards data to ThingsBoard.
 - [ThingsGateway](https://github.com/ThingsGateway/ThingsGateway) - Cross-platform .NET 8 gateway for edge data acquisition with PLC, Modbus and OPC UA drivers and a web configuration interface.
