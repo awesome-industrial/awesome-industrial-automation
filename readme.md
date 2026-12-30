@@ -350,6 +350,7 @@ _Production management, OEE, maintenance and quality on the shop floor._
 
 ### Quality
 
+- [Equipment Manual Translation Acceptance Checklist](https://www.trsol.com/fanyifuwu/shuomingshufanyi/caigou-yanshou-jianchabiao.html) `Commercial` - Checks translated equipment manuals against agreed deliverables and records page references and corrective actions in Chinese.
 - [Minitab](https://www.minitab.com/) `Commercial` - Statistical software for SPC, capability analysis, measurement system analysis and design of experiments.
 - [OpenRegulatory Templates](https://github.com/openregulatory/templates) - Free document templates for a quality management system under ISO 13485, IEC 62304, ISO 14971 and IEC 62366.
 - [qcc](https://github.com/luca-scr/qcc) - R package for statistical quality control charts, process capability analysis, and Pareto and cause-and-effect diagrams.

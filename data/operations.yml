@@ -64,3 +64,7 @@ sections:
         url: https://www.minitab.com/
         description: Statistical software for SPC, capability analysis, measurement system analysis and design of experiments.
         commercial: true
+      - name: Equipment Manual Translation Acceptance Checklist
+        url: https://www.trsol.com/fanyifuwu/shuomingshufanyi/caigou-yanshou-jianchabiao.html
+        description: Checks translated equipment manuals against agreed deliverables and records page references and corrective actions in Chinese.
+        commercial: true
