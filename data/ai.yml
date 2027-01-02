@@ -61,6 +61,9 @@ sections:
       - name: CODESYS MCP Toolkit
         url: https://github.com/johannesPettersson80/codesys-mcp-toolkit
         description: MCP server that edits, compiles and tests Structured Text in CODESYS V3.5 projects through a live CODESYS session and its simulator.
+      - name: mcptoolkit-for-codesys
+        url: https://github.com/zbest1000/mcptoolkit-for-codesys
+        description: MCP server that writes ST, ladder, FBD and SFC in CODESYS V3.5 projects, edits visualizations, and runs test cases in simulation.
       - name: TIA Portal MCP Server
         url: https://github.com/Czarnak/tia-portal-mcp
         description: MCP server for Siemens TIA Portal V21 that reads and, in guarded modes, edits PLC blocks, tags, hardware and WinCC Unified HMI through Openness.
