@@ -435,6 +435,7 @@ _Machine learning on machine data, AI agents that talk to the plant, and the dat
 - [AutoPLC](https://github.com/cangkui/AutoPLC) - Research framework and benchmarks for generating vendor-specific IEC 61131-3 Structured Text with LLMs.
 - [CODESYS MCP Toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit) - MCP server that edits, compiles and tests Structured Text in CODESYS V3.5 projects through a live CODESYS session and its simulator.
 - [kukapay OPC UA MCP](https://github.com/kukapay/opcua-mcp) - Python MCP server with tools to read, write and browse nodes on an OPC UA server.
+- [mcptoolkit-for-codesys](https://github.com/zbest1000/mcptoolkit-for-codesys) - MCP server that writes ST, ladder, FBD and SFC in CODESYS V3.5 projects, edits visualizations, and runs test cases in simulation.
 - [Modbus MCP Server](https://github.com/ezhuk/modbus-mcp) - Python MCP server that reads and writes Modbus registers and coils, with devices named by host, port and unit.
 - [Predictive Maintenance MCP](https://github.com/LGDiMaggio/predictive-maintenance-mcp) - MCP server for vibration diagnostics with bearing fault checks and ISO 10816 severity zones, refusing answers when inputs are missing.
 - [Proxus Industrial MCP Server](https://github.com/proxus-io/proxus-mcp) - Read-only Modbus TCP and OPC UA access for AI agents through MCP, shipped as a single Native AOT binary.
